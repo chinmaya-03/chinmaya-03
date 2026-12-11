@@ -8,7 +8,7 @@
 
 > **I don't just build apps — I automate how they're built, tested, secured, and shipped.** ⚙️
 
-I build full-stack apps with **React, Node.js, and MongoDB**, then take them all the way to production with automated **CI/CD pipelines, Docker, Kubernetes, Terraform, and ArgoCD on AWS**, so every push goes from code to a live, monitored deployment without manual steps.
+I build full-stack apps and take them all the way to production with automated **CI/CD pipelines, Docker, Kubernetes, Terraform, and ArgoCD on AWS**, so every push goes from code to a live, monitored deployment without manual steps.
 
 - ☁️ **Focus:** Cloud infrastructure, automation, and secure delivery pipelines
 - 🔐 **DevSecOps:** Trivy, SonarQube, OWASP Dependency-Check
